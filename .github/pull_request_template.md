@@ -1,5 +1,5 @@
 > [!WARNING]
-> **STOP:** All Pull Requests MUST target the `develop` branch. Any PR targeting `main` will be closed immediately.
+> **Please target `develop`.** The `master` branch is reserved for releases.
 
 ## Description
 <!-- Describe your changes in detail. What does this PR do? -->
@@ -20,10 +20,10 @@ Fixes #
 ## Code Quality & Testing Checklist
 <!-- You must check all the boxes below before submitting your PR. -->
 - [ ] I have targeted the `develop` branch.
-- [ ] I have tested my changes locally. <!-- using a dummy SQLite database (NOT the production database). -->
+- [ ] I have tested my changes locally and have not used production data.
 - [ ] I have formatted my code by running `mvn spotless:apply`.
-- [ ] I have verified my logic and tests pass by running `mvn clean install` without any Checkstyle or JUnit errors.
-- [ ] My commits follow standard naming conventions and provide clear history.
+- [ ] `mvn clean verify` passes, including Checkstyle and tests.
+- [ ] My commit messages are clear and describe the changes.
 
 ## Additional Notes (Optional)
 <!-- Add any extra context, screenshots, or information the reviewer might need here. -->

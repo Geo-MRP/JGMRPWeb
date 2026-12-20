@@ -15,10 +15,10 @@
         <!-- NAMING CONVENTIONS                                              -->
         <!-- =============================================================== -->
 
-        <!-- Classes and Interfaces must be PascalCase (e.g., PingCommand) -->
+        <!-- Classes and interfaces must be PascalCase (e.g., AccountController) -->
         <module name="TypeName"/>
 
-        <!-- Methods must be camelCase (e.g., executeCommand) -->
+        <!-- Methods must be camelCase (e.g., findAccount) -->
         <module name="MethodName"/>
 
         <!-- Local variables must be camelCase -->
