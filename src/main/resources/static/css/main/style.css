@@ -1,0 +1,239 @@
+/* Rules for the entire page */
+html {
+	scroll-behavior: smooth;
+}
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	margin: 0;
+	color: white;
+	background: linear-gradient(180deg, #6d7486, #0a0d13);
+	overflow-x: hidden;
+	min-height: 100vh;
+}
+/* Utility Clases */
+.flex {
+	display: flex;
+}
+.no-flex {
+	display: revert;
+}
+.flex-fill {
+	flex: 1;
+}
+.justify-main-padding {
+	padding-left: 5em;
+}
+.justified-text {
+	text-align: justify;
+}
+.center-content {
+	align-content: center;
+}
+.blue-button {
+	background-color: skyblue;
+    padding: 1em;
+    border-radius: 2em;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+	margin-top: 2em;
+	display: inline-block;
+}
+/* Top navigation bar */
+header {
+	display: flex;
+}
+header h1 {
+	text-align: center;
+	padding-left: 1em;
+	font-weight: normal;
+}
+header h1 a {
+	text-decoration: none;
+	color: white;
+}
+header h1 stronger {
+	font-weight: bold;
+	font-size: larger;
+}
+header div {
+	flex: 1;
+}
+header nav {
+	align-content: center;
+	padding-right: 2em;
+}
+header nav ul {
+	display: flex;
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+}
+header nav ul li {
+	padding: 0 1em;
+}
+header nav ul li a {
+	text-decoration: none;
+	color: white;
+	text-wrap-mode: nowrap;
+}
+/* Content CSS */
+main {
+	padding-right: 5em;
+}
+main section {
+	padding: 4em 0;
+	display: flex;
+}
+
+.welcome img {
+	width: 400px;
+	margin-left: auto;
+    margin-right: auto;
+}
+.welcome div {
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.welcome div h1 {
+	padding: 0 20%;
+    text-align: center;
+}
+
+.who-we-are {
+	padding-left: 5em;
+    font-size: 1.5em;
+}
+.who-we-are a {
+	font-size: 1rem;
+	margin-right: 1em;
+}
+
+/* Mobile devices */
+@media (max-width: 780px) {
+	.justify-main-padding {
+		padding-left: 0;
+	}
+	.flex {
+		flex-direction: column-reverse;
+	}
+	main {
+		padding: 0;
+	}
+	main section {
+		flex-direction: column-reverse;
+	}
+	.who-we-are {
+		padding: 0;
+	}
+	header nav ul {
+		flex-direction: column;
+		align-items: center;
+	}
+	body {
+		text-align: center;
+	}
+	.outtro div img {
+		max-width: 90vw !important;
+	}
+	.about div div p {
+		padding: 0 !important;
+	}
+}
+
+
+
+.carousel-container {
+  overflow: hidden;
+  width: 100vw;
+}
+
+.carousel-track {
+  display: flex;
+  width: max-content; /* Ensures the track is as wide as all images combined */
+  animation: scroll 20s linear infinite;
+}
+
+.carousel-item {
+  position: relative;
+  width: 400px;
+  flex-shrink: 0;
+  margin-left: 2em;
+}
+
+.carousel-track img {
+  width: 100%;
+  display: block;
+  max-width: unset !important;
+}
+
+.carousel-overlay-btn {
+  position: absolute;
+  bottom: 1em;
+  right: 1em;
+  background-color: skyblue;
+  padding: 0.75em 1.5em;
+  border-radius: 1.5em;
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+  opacity: 0.95;
+  transition: opacity 0.3s, transform 0.3s;
+  z-index: 10;
+}
+
+.carousel-overlay-btn:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Move left by exactly half the track's width */
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause on hover (Optional) */
+.carousel-track:hover {
+  animation-play-state: paused;
+}
+
+.outtro {
+	display: flex;
+    text-align: center;
+    padding: 4em 0;
+    align-items: center;
+	font-size: 2em;
+}
+.outtro div img {
+	max-width: 50vw;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+footer {
+	text-align: center;
+	padding: 2em 0;
+}
+
+/* specifically button-list classed li */
+.button-list {
+	line-height: 5em;
+}
+
+img, video {
+	max-width: 90vw;
+	height: auto !important;
+	border-radius: 1rem;
+	margin: auto;
+}
+
+.about div div p {
+	padding-right: 4em;
+}
