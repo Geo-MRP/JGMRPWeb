@@ -1,5 +1,5 @@
 > [!WARNING]
-> **Please target `develop`.** The `master` branch is reserved for releases.
+> **STOP:** All Pull Requests MUST target the `develop` branch. Pull Requests targeting `master` will be closed; `master` is reserved for releases.
 
 ## Description
 <!-- Describe your changes in detail. What does this PR do? -->
@@ -20,10 +20,10 @@ Fixes #
 ## Code Quality & Testing Checklist
 <!-- You must check all the boxes below before submitting your PR. -->
 - [ ] I have targeted the `develop` branch.
-- [ ] I have tested my changes locally and have not used production data.
+- [ ] I have tested my changes locally. <!-- For database integration tests, use a non-production PostgreSQL database, never production data. -->
 - [ ] I have formatted my code by running `mvn spotless:apply`.
 - [ ] `mvn clean verify` passes, including Checkstyle and tests.
-- [ ] My commit messages are clear and describe the changes.
+- [ ] My commits follow standard naming conventions and provide clear history.
 
 ## Additional Notes (Optional)
 <!-- Add any extra context, screenshots, or information the reviewer might need here. -->

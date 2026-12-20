@@ -1,19 +1,19 @@
 ---
 name: Feature Request
-about: Suggest an improvement to the JGMRPWeb website or API
+about: Suggest a new feature for JGMRPWeb and the GMRP community
 title: "[FEATURE] "
 labels: enhancement
 assignees: ''
 ---
 
 ## Feature Description
-<!-- Describe the website or API capability you would like to add. -->
+<!-- Clearly describe the website, API, or service capability you would like to add. -->
 
-## Who would benefit, and how?
-<!-- Explain how this would help JGMRPWeb users or the GeoFS Military Roleplay community. -->
+## Why does the GMRP community need this?
+<!-- Explain how this would improve the community's use of the website, APIs, or related services. -->
 
 ## Proposed Implementation (Optional)
-<!-- If useful, outline the affected page, API, or service. -->
+<!-- If you are a developer, outline how you would build this (e.g., add a page or API endpoint backed by an application service). -->
 
 ## Alternatives Considered
-<!-- Describe alternatives or workarounds you have considered. -->
+<!-- Describe any alternative solutions or existing workarounds you have considered. -->
