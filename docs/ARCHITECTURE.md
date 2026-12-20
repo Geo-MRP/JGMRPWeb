@@ -1,4 +1,5 @@
 # Architecture
+This document describes how JGMRPWeb is structured so contributors can orient themselves quickly and add new features without fighting the existing design.
 
 ## Approach
 
@@ -16,7 +17,7 @@ JGMRPWeb/
 ├── pom.xml
 └── src/
     ├── main/java/com/geomrp/web/
-    │   ├── JgmrpWebApplication.java
+    │   ├── Main.java
     │   ├── config/                 # Application-wide Spring configuration
     │   ├── shared/                 # Small, genuinely cross-cutting components
     │   ├── accounts/               # Example capability/module
@@ -39,8 +40,8 @@ Subdomains are routing and presentation boundaries, not deployment boundaries. T
 
 ## Database
 
-The application connects to the Oracle database through JDBC. Keep SQL and persistence code inside the capability that owns the related data. Modules may use the same database and application deployment, but should not depend on one another's persistence implementation. Coordinate schema changes with the modules that own the affected data.
+The application connects to the PostgreSQL database through JDBC. Keep SQL and persistence code inside the capability that owns the related data. Modules may use the same database and application deployment, but should not depend on one another's persistence implementation. Coordinate schema changes with the modules that own the affected data.
 
 ## Testing
 
-Add JUnit Jupiter unit tests for new or changed behavior and keep tests alongside the corresponding modules under `src/test/java`. Prefer real collaborators or small fakes; use Mockito only when a dependency is impractical to use directly in a unit test. Unit tests should not require a running web server, network service, or Oracle instance unless the test is explicitly an integration test.
+Add JUnit Jupiter unit tests for new or changed behavior and keep tests alongside the corresponding modules under `src/test/java`. Prefer real collaborators or small fakes; use Mockito only when a dependency is impractical to use directly in a unit test. Unit tests should not require a running web server, network service, or PostgreSQL instance unless the test is explicitly an integration test.
