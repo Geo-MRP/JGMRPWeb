@@ -82,32 +82,114 @@ main {
 	padding-right: 5em;
 }
 main section {
-	padding: 4em 0;
+	padding: 2em 0;
 	display: flex;
 }
 
-.welcome img {
-	width: 400px;
-	margin-left: auto;
-    margin-right: auto;
+.welcome {
+	position: relative;
+	isolation: isolate;
+	align-items: center;
+	box-sizing: border-box;
+	width: calc(100% + 5em);
+	min-height: 36rem;
+	margin-right: -5em;
+	overflow: hidden;
 }
-.welcome div {
+
+.welcome::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	background: linear-gradient(90deg, rgba(10, 13, 19, 0.94) 0%, rgba(10, 13, 19, 0.72) 48%, rgba(10, 13, 19, 0.38) 100%),
+		linear-gradient(0deg, rgba(10, 13, 19, 0.4), transparent 60%);
+	pointer-events: none;
+}
+
+.welcome-backdrop {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+}
+
+.welcome-backdrop img {
+	width: 100% !important;
+	height: 100% !important;
+	max-width: none !important;
+	margin: 0;
+	border-radius: 0;
+	object-fit: cover;
+	object-position: center 55%;
+}
+
+.welcome .welcome-copy {
 	display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
+    justify-content: center;
+    padding-left: 5em;
+	position: relative;
+	z-index: 2;
 }
-.welcome div h1 {
-	padding: 0 20%;
-    text-align: center;
+
+.welcome .welcome-copy h1 {
+    max-width: 20ch;
+    margin: 0;
+    font-size: clamp(3.5rem, 4vw, 4rem);
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+    text-align: left;
+    text-wrap: balance;
+}
+
+.welcome .welcome-actions {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1em;
+    flex-wrap: wrap;
+}
+
+.welcome .welcome-actions .blue-button {
+    margin-top: 2em;
+}
+
+.welcome .primary-button {
+    background: skyblue;
+    padding: 1em 1.5em;
+    font-size: 1.1rem;
+}
+
+.welcome .secondary-button {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    color: white;
 }
 
 .who-we-are {
 	padding-left: 5em;
     font-size: 1.5em;
 }
+.who-we-are p {
+	max-width: 65ch;
+	margin-right: auto;
+	font-size: 1.2rem;
+}
 .who-we-are a {
 	font-size: 1rem;
 	margin-right: 1em;
+}
+
+.solid-button {
+	background-color: skyblue;
+	color: black;
+}
+
+.outline-button {
+	background: transparent;
+	border: 1px solid rgba(255, 255, 255, 0.65);
+	color: white;
 }
 
 /* Mobile devices */
@@ -126,6 +208,24 @@ main section {
 	}
 	.who-we-are {
 		padding: 0;
+	}
+	.welcome {
+		width: 100%;
+		min-height: 34rem;
+		margin-right: 0;
+	}
+	.welcome .welcome-copy {
+		padding: 2em 1.5em;
+		align-items: flex-start;
+		align-self: stretch;
+		box-sizing: border-box;
+	}
+	.welcome .welcome-copy h1 {
+		font-size: clamp(2.5rem, 10vw, 3.5rem);
+		text-align: left;
+	}
+	.welcome .welcome-actions {
+		justify-content: flex-start;
 	}
 	header nav ul {
 		flex-direction: column;
@@ -158,14 +258,17 @@ main section {
 .carousel-item {
   position: relative;
   width: 400px;
+  height: 250px;
   flex-shrink: 0;
   margin-left: 2em;
 }
 
 .carousel-track img {
   width: 100%;
+  height: 100% !important;
   display: block;
   max-width: unset !important;
+  object-fit: cover;
 }
 
 .carousel-overlay-btn {
@@ -207,9 +310,23 @@ main section {
 .outtro {
 	display: flex;
     text-align: center;
-    padding: 4em 0;
+    padding: 2em 0;
     align-items: center;
 	font-size: 2em;
+}
+.outtro .flex-fill {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+}
+.outtro h1 {
+	margin: 0;
+}
+.outtro .blue-button {
+	font-size: 1rem;
+	margin-top: 0;
 }
 .outtro div img {
 	max-width: 50vw;
@@ -220,6 +337,10 @@ main section {
 footer {
 	text-align: center;
 	padding: 2em 0;
+}
+
+footer a {
+	color: #7dd3fc;
 }
 
 /* specifically button-list classed li */

@@ -8,14 +8,15 @@
 <header th:replace="~{fragments/site :: header}"></header>
 <main>
     <section class="welcome">
-        <div class="flex-fill">
-            <div class="flex-fill"></div>
-            <h1>Join a community of military and aviation enthusiasts</h1>
-            <!-- Learn button that scrolls to the next section -->
-            <a class="blue-button" href="#learn-more">Learn More</a>
+        <div class="welcome-backdrop" aria-hidden="true">
+            <img th:src="@{/images/main/hero.png}" src="/images/main/hero.png" alt="">
         </div>
-        <div class="flex-fill">
-            <img th:src="@{/images/main/f22.webp}" src="/images/main/f22.webp" alt="Image of fighter jet">
+        <div class="welcome-copy flex-fill">
+            <h1>Join a community of military and aviation enthusiasts</h1>
+            <div class="welcome-actions">
+                <a class="blue-button primary-button" href="https://discord.com/invite/updVrRXm4P">Join Discord</a>
+                <a class="blue-button secondary-button" href="#learn-more">Learn More</a>
+            </div>
         </div>
     </section>
     <section class="carousel-container">
@@ -63,12 +64,14 @@
     <section class="who-we-are no-flex" id="learn-more">
         <h2>What is GMRP?</h2>
         <p>GeoFS Military Roleplay is a persistent military sandbox that blends real flight simulation with structured international diplomacy. Unlike typical RP groups, our operations unfold directly inside the GeoFS flight simulator, while the planning, politics, and coordination happen within our active Discord community.</p>
-        <a class="blue-button" href="https://discord.com/invite/updVrRXm4P">Join Now</a><a class="blue-button" th:href="@{/about}" href="/about">More About Us</a>
+        <a class="blue-button solid-button" href="https://discord.com/invite/updVrRXm4P">Join Now</a>
+        <a class="blue-button outline-button" th:href="@{/about}" href="/about">More About Us</a>
     </section>
     <section class="outtro">
         <div class="flex-fill">
             <h1>See you in the skies!</h1>
-            <div></div>
+            <br>
+            <a class="blue-button solid-button" href="https://discord.com/invite/updVrRXm4P">Join Discord</a>
         </div>
         <div>
             <img src="/images/main/outtro.webp" alt="Image of fighter jet">
