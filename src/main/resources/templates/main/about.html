@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/site :: head('About Us')}">
+    <meta charset="UTF-8">
+    <title>About Us - GMRP</title>
+</head>
+<body>
+<header th:replace="~{fragments/site :: header}"></header>
+<main>
+    <section class="about justify-main-padding no-flex">
+        <h1>What is GMRP?</h1>
+
+        <!-- Left text + right image -->
+        <div class="flex">
+            <div class="flex-fill center-content">
+                <p class="justified-text"><strong>GeoFS Military Roleplay</strong> is a fun military sandbox community that blends flight simulation and immersive roleplay. We offer a unique experience where real-time flight operations in <strong>GeoFS</strong> meet complex international diplomacy, strategic planning, and a global economy. In GMRP, every patrol, decision, and alliance matters. Whether you are a pilot on the front lines or a commander shaping national policy, your actions leave a lasting mark on our virtual world.</p>
+            </div>
+            <div class="flex flex-fill">
+                <!-- <img src="/images/main/gmrp.png" alt="Animated GMRP Logo"> -->
+                <video autoplay loop muted playsinline poster="" style="width: 500px;">
+                    <source th:src="@{/videos/animated_GMRP_logo.webm}" src="/videos/animated_GMRP_logo.webm" type="video/mp4">
+                </video>
+            </div>
+        </div>
+
+        <hr>
+
+        <h1>What can I do in GMRP?</h1>
+
+        <p>Our community is built on the pillars of realism, teamwork, and career progression. As a member, you can dive into:</p>
+
+        <ul>
+            <li><strong>Aerial Combat &amp; Operations:</strong> Master dogfighting, bombing missions, search and rescue, and territorial annexations.</li>
+            <li><strong>International Diplomacy:</strong> Represent established world powers, Special Administrative Regions, or elite Private Military Companies (PMCs).</li>
+            <li><strong>Strategic Politics:</strong> Engage in high-stakes espionage, rebellions, and counter-terrorism operations.</li>
+            <li><strong>Global Economics:</strong> Participate in a living international arms trade, managing logistics and national strategy.</li>
+            <li><strong>Leadership Development:</strong> Rise through the ranks from a junior officer to High Command, gaining organizational skills that translate to the real world.</li>
+        </ul>
+
+        <hr>
+
+        <h3>🗺️ Our Community</h3>
+
+        <p>At its heart, GMRP is a tight-knit community of hundreds of players. We believe in providing a structured environment where newcomers can learn and veterans can lead. Through our integrated Discord server and dedicated Wiki, we maintain a deep lore and a consistent, evolving history driven entirely by our members.</p>
+
+        <hr>
+
+        <h3>🛩️ How to Begin Your Journey</h3>
+
+        <p>Every great commander starts in the cockpit. To maintain order and realism, all new members begin by joining a specific military force.</p>
+
+        <ol>
+            <li><strong>Enlist:</strong> Choose a nation or PMC that aligns with your goals.</li>
+            <li><strong>Train:</strong> Learn the essentials of combat flight and strategic gameplay from experienced officers.</li>
+            <li><strong>Advance:</strong> Earn your stripes through missions and operations, making connections that will last throughout your career.</li>
+        </ol>
+
+        <p><strong>Ready to take flight?</strong><br>
+        Join our community today and shape the future of the virtual skies.</p>
+        <a class="blue-button" href="https://discord.com/invite/updVrRXm4P">Join our Discord</a><br>
+        <a class="blue-button" href="https://geofs.fandom.com/wiki/GeoFS_Military_Roleplay">See the Wiki</a><br>
+        <a class="blue-button" href="https://www.reddit.com/r/GeoFSMilitaryRP/">Read our Reddit</a><br>
+    </section>
+</main>
+<footer th:replace="~{fragments/site :: footer}"></footer>
+</body>
+</html>
